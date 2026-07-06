@@ -24,7 +24,7 @@
   },
   "devDependencies": {
     "eslint": "^10.0.0",
-    "globals": "^17.3.0"
+    "globals": "^17.7.0"
   },
   "cypress-cucumber-preprocessor": {
     "nonGlobalStepDefinitions": true
